@@ -1,0 +1,9 @@
+{
+  "name": "quiz2-crud-app-runner",
+  "private": true,
+  "scripts": {
+    "start": "flutter run -d linux",
+    "analyze": "flutter analyze",
+    "test": "flutter test"
+  }
+}
